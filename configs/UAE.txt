@@ -1,6 +1,6 @@
 ss://0ed9418b-e687-4c2d-8869-7e368c44887e@191.101.8.41:8443?mode=gun&security=reality&encryption=none&pbk=NW2c4t6gXODenb0_Mo5Qf-1nrJr5xFQm30zf-IVfHjY&type=grpc&serviceName=grpc&sni=nl41.homelab-cdn.cloud&sid=08#REALITY|AE🇦🇪
 ss://1408e7de-a086-41e9-997d-06612883f3ae@s2.ihigkgloybfhygkih.pw:8443/?type=tcp&encryption=none&flow=&security=tls#%F0%9F%87%A6%F0%9F%87%AA%20AE%20%7C%20VLESS%20%7C%20%40v2rayngconfig%20%231
-ss://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?&security=false&fp=chrome&type=ws&headerType=none&host=uae.unixzone.us&path=%2F#%5Bwww.v2nodes.com%5D%20vless-AE-1...%20%231
+ss://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#%F0%9F%87%A6%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20vless-AE-1...%20%231
 ss://3a4ddfac-e7da-48c9-9648-4a366109fc3a@api.steamsale.ir:443/?type=tcp&encryption=none&flow=#%F0%9F%87%A6%F0%9F%87%AA%20AE%20%7C%20VLESS%20%7C%20%40ai_duet%20%231
 ss://86420b69-84f9-4726-ab17-fb0a7bc05d8f@31.58.191.93:443?mode=auto&path=%2F&security=reality&encryption=none&pbk=0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo&type=xhttp&sni=n4.fernstatic.com&sid=3b1a6acf74e481e7#REALITY|AE🇦🇪
 ss://920b3cd9-4f82-4669-bbd2-d4a28b9052c6@212.192.3.63:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcdf#REALITY|AE🇦🇪
@@ -52,7 +52,7 @@ trojan://aR9EJWEB2Jp3m6xKJK=Ct7kLyqFSU-iDBR@92.119.35.127:443?security=tls#%F0%9
 trojan://aR9EJWEB2Jp3m6xKJK=Ct7kLyqFSU-iDBR@92.119.35.130:443?security=tls#%F0%9F%87%A6%F0%9F%87%AAAE-92.119.35.130-0983
 vless://0ed9418b-e687-4c2d-8869-7e368c44887e@191.101.8.41:8443?mode=gun&security=reality&encryption=none&pbk=NW2c4t6gXODenb0_Mo5Qf-1nrJr5xFQm30zf-IVfHjY&type=grpc&serviceName=grpc&sni=nl41.homelab-cdn.cloud&sid=08#REALITY|AE🇦🇪
 vless://1408e7de-a086-41e9-997d-06612883f3ae@s2.ihigkgloybfhygkih.pw:8443/?type=tcp&encryption=none&flow=&security=tls#%F0%9F%87%A6%F0%9F%87%AA%20AE%20%7C%20VLESS%20%7C%20%40v2rayngconfig%20%231
-vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?&security=false&fp=chrome&type=ws&headerType=none&host=uae.unixzone.us&path=%2F#%5Bwww.v2nodes.com%5D%20vless-AE-1...%20%231
+vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#%F0%9F%87%A6%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20vless-AE-1...%20%231
 vless://3a4ddfac-e7da-48c9-9648-4a366109fc3a@api.steamsale.ir:443/?type=tcp&encryption=none&flow=#%F0%9F%87%A6%F0%9F%87%AA%20AE%20%7C%20VLESS%20%7C%20%40ai_duet%20%231
 vless://86420b69-84f9-4726-ab17-fb0a7bc05d8f@31.58.191.93:443?mode=auto&path=%2F&security=reality&encryption=none&pbk=0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo&type=xhttp&sni=n4.fernstatic.com&sid=3b1a6acf74e481e7#REALITY|AE🇦🇪
 vless://920b3cd9-4f82-4669-bbd2-d4a28b9052c6@212.192.3.63:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcdf#REALITY|AE🇦🇪
