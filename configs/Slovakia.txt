@@ -1,8 +1,10 @@
 ss://5c040f1d45db43bd8d46e4950e433735@178.83.150.6:11371#SK%F0%9F%87%B8%F0%9F%87%B0+%7C+178.83.150.6-11371+%7C+128.6ms
 ss://5c040f1d45db43bd8d46e4950e433735@178.83.150.8:1270#SK%F0%9F%87%B8%F0%9F%87%B0+%7C+178.83.150.8-1270+%7C+137.7ms
+ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.16:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#%E6%96%AF%E6%B4%9B%E4%BC%90%E5%85%8B%20%7C%20SVK
 ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#REALITY|SK🇸🇰
 ss://931729a8-3c20-4841-89a1-f18dc9ce0a6f@46.229.243.69:8443/?type=raw&encryption=none&security=tls&sni=cdn7-39.vk-cdnvideo.com&fp=chrome#-%3ESK%2B%28%40DeamNet_Proxy%29
 ss://931729a8-3c20-4841-89a1-f18dc9ce0a6f@77.74.123.162:8443/?type=tcp&encryption=none&security=tls&sni=cdn7-39.vk-cdnvideo.com&fp=chrome#%3E%3E%40oneclickvpnkeys%3A%3ASK%20%281%29
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.16:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#%E6%96%AF%E6%B4%9B%E4%BC%90%E5%85%8B%20%7C%20SVK
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#REALITY|SK🇸🇰
 vless://931729a8-3c20-4841-89a1-f18dc9ce0a6f@46.229.243.69:8443/?type=raw&encryption=none&security=tls&sni=cdn7-39.vk-cdnvideo.com&fp=chrome#-%3ESK%2B%28%40DeamNet_Proxy%29
 vless://931729a8-3c20-4841-89a1-f18dc9ce0a6f@77.74.123.162:8443/?type=tcp&encryption=none&security=tls&sni=cdn7-39.vk-cdnvideo.com&fp=chrome#%3E%3E%40oneclickvpnkeys%3A%3ASK%20%281%29
