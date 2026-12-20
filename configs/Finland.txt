@@ -15,6 +15,7 @@ ss://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?mode=auto&path=%2Fxh
 ss://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?type=xhttp&security=tls&fp=firefox&sni=fi2.detectivegame.world&path=%2Fxh&host=fi2.detectivegame.world&mode=auto&encryption=none#FI🇫🇮
 ss://43875cea-4940-4e9c-8362-b3858171968f@fi1.detectivegame.world:8010?path=%2Fxh&security=tls&alpn=h2&encryption=none&host=fi1.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi1.detectivegame.world#FI🇫🇮
 ss://455cfdc6-9abf-4e40-863f-5ff6cc63457c@107.181.151.241:443/?type=raw&encryption=none&flow=xtls-rprx-vision&sni=www.microsoft.com&fp=chrome&security=reality&pbk=FjcEZNQ8t5E4R04_11T6ghsOutdqwKKrelkuadakoQg&sid=18e4d2d21241#-%3EFI%2B%28%40DeamNet_Proxy%29%20%285%29
+ss://52d94c41-f34c-4a17-8f73-d2765433cac5@static.206.97.167.89.clients.your-server.de:443?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=static.224.138.28.2.clients.your-server.de&type=tcp#🆔soskeynet%20🔒%20VL-TCP-N/A%20🇫🇮%20FI%20427ms
 ss://5c040f1d45db43bd8d46e4950e433735@107.149.35.15:11371#FI%F0%9F%87%AB%F0%9F%87%AE+%7C+107.149.35.15-11371+%7C+174.84ms
 ss://5c040f1d45db43bd8d46e4950e433735@107.149.35.6:11371#FI%F0%9F%87%AB%F0%9F%87%AE+%7C+107.149.35.6-11371+%7C+175.09ms
 ss://638c1918-f6f0-4ecc-85e6-a3ac50ed9c02@157.180.123.25:443?path=%2Flinkws%3Fed&security=&encryption=none&host=157.180.123.25&type=ws#Finland%20Hetzner
@@ -107,6 +108,7 @@ vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?mode=auto&path=%2
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?type=xhttp&security=tls&fp=firefox&sni=fi2.detectivegame.world&path=%2Fxh&host=fi2.detectivegame.world&mode=auto&encryption=none#FI🇫🇮
 vless://43875cea-4940-4e9c-8362-b3858171968f@fi1.detectivegame.world:8010?path=%2Fxh&security=tls&alpn=h2&encryption=none&host=fi1.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi1.detectivegame.world#FI🇫🇮
 vless://455cfdc6-9abf-4e40-863f-5ff6cc63457c@107.181.151.241:443/?type=raw&encryption=none&flow=xtls-rprx-vision&sni=www.microsoft.com&fp=chrome&security=reality&pbk=FjcEZNQ8t5E4R04_11T6ghsOutdqwKKrelkuadakoQg&sid=18e4d2d21241#-%3EFI%2B%28%40DeamNet_Proxy%29%20%285%29
+vless://52d94c41-f34c-4a17-8f73-d2765433cac5@static.206.97.167.89.clients.your-server.de:443?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=static.224.138.28.2.clients.your-server.de&type=tcp#🆔soskeynet%20🔒%20VL-TCP-N/A%20🇫🇮%20FI%20427ms
 vless://638c1918-f6f0-4ecc-85e6-a3ac50ed9c02@157.180.123.25:443?path=%2Flinkws%3Fed&security=&encryption=none&host=157.180.123.25&type=ws#Finland%20Hetzner
 vless://638c1918-f6f0-4ecc-85e6-a3ac50ed9c02@157.180.123.25:443?path=%2Flinkws%3Fed&security=none&encryption=none&host=157.180.123.25&type=ws#Finland%20Hetzner
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@107.149.35.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#REALITY|FI🇫🇮

@@ -11,7 +11,7 @@ ss://52a5a29f-c162-411a-8a37-a3f11b0dc537@20.215.66.17:2083?security=reality&enc
 ss://5c040f1d45db43bd8d46e4950e433735@178.95.224.6:11371#PL%F0%9F%87%B5%F0%9F%87%B1+%7C+178.95.224.6-11371+%7C+174.37ms
 ss://5c040f1d45db43bd8d46e4950e433735@178.95.224.8:1270#PL%F0%9F%87%B5%F0%9F%87%B1+%7C+178.95.224.8-1270+%7C+175.19ms
 ss://5c040f1d45db43bd8d46e4950e433735@84.20.4.84:1270#PL%F0%9F%87%B5%F0%9F%87%B1+%7C+84.20.4.84-1270+%7C+173.64ms
-ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@147.136.86.16:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%F0%9F%87%B5%F0%9F%87%B1%20%E6%B3%A2%E5%85%B0%20%7C%20POL%20%231
+ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@147.136.86.16:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#%E6%B3%A2%E5%85%B0%20%7C%20POL
 ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.95.224.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#REALITY|PL🇵🇱
 ss://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?encryption=none&type=grpc&security=tls&mode=gun&sni=pl2.omgcloud.ru&fp=firefox#PL🇵🇱
 ss://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#PL🇵🇱
@@ -162,7 +162,7 @@ vless://3712ef41-fd0b-43a0-b1c0-72e51043dfc8@138.124.72.123:11132/?type=raw&encr
 vless://416560bf-9ebb-4a43-96b6-e353e3d3572a@45.140.204.121:443/?type=raw&encryption=none&sni=yahoo.com&security=reality&pbk=MYU0vSA5rfofPjIwynqoPsr60F_swjCHCDX0yJPKwT0&sid=08bf0000#-%3EPL%2B%28%40DeamNet_Proxy%29%20%285%29
 vless://47ec2037-4d21-453b-9c10-0c827ce998a8@64.176.73.210:15667/?type=tcp&encryption=none#%F0%9F%91%89%F0%9F%86%94%40v2ray_configs_pool%F0%9F%93%A1%F0%9F%87%B5%F0%9F%87%B1%C2%AE%EF%B8%8FPoland%C2%A9%EF%B8%8FWarsaw%F0%9F%85%BF%EF%B8%8Fping%3A36ms
 vless://52a5a29f-c162-411a-8a37-a3f11b0dc537@20.215.66.17:2083?security=reality&encryption=none&pbk=WbgtxLlo2gmTzB4Wzxgh_U7G97d4ENTS10fYIoujET4&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=0123456789abcdef#REALITY|PL🇵🇱
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@147.136.86.16:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%F0%9F%87%B5%F0%9F%87%B1%20%E6%B3%A2%E5%85%B0%20%7C%20POL%20%231
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@147.136.86.16:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#%E6%B3%A2%E5%85%B0%20%7C%20POL
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.95.224.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#REALITY|PL🇵🇱
 vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?encryption=none&type=grpc&security=tls&mode=gun&sni=pl2.omgcloud.ru&fp=firefox#PL🇵🇱
 vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#PL🇵🇱
