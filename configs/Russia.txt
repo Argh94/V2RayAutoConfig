@@ -1,4 +1,5 @@
 ss://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.32:5269?security=reality&encryption=none&pbk=meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA&headerType=none&fp=qq&type=tcp&sni=max.ru&sid=4b198dc3bfffb7af#REALITY|RU🇷🇺
+ss://126e2c5f-20ab-4d85-8255-0dc90a39a08d@82.147.74.6:443?sni=cdn-3.musicboss.eu&alpn=h2&fp=chrome&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%E4%BF%84%E7%BD%97%E6%96%AF%20%7C%20RUS%20%231
 ss://20ed6c14-1ddf-4a75-beeb-b12fa0b3ded5@153.80.241.249:443?security=reality&encryption=none&pbk=R6dPLGB9VuzuqJWPfV8ktyDTOwHS2b2IDFlZvoNm4yY&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fi.kps-l1.com&sid=abcd1234#REALITY|RU🇷🇺
 ss://250865f0-4a0f-4e2e-8d14-4c39a25d0bef@g2de.velnix-services.ir:1080?security=reality&encryption=none&pbk=qmCIBP5Y6Pu7oxY--0sOXglNvHV9byxo2cyVsfAqUiI&headerType=none&fp=chrome&type=tcp&sni=www6.gameservice-iramn3.com&sid=307eb35dbf3a5385#REALITY|RU🇷🇺
 ss://27f26dee-9cf1-4cca-93f8-9ac23d311408@147.45.47.101:8443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=apple.com&sid=6ba85179e30d4fc2#REALITY|RU🇷🇺
@@ -114,6 +115,7 @@ trojan://ttfang@45.67.215.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B
 trojan://vpn@45.82.14.144:2025/?type=ws&path=%2F&security=tls&sni=dns.google.com#%F0%9F%87%B7%F0%9F%87%BARU-45.82.14.144-0625
 trojan://xxoo@194.156.99.39:443?security=tls#%F0%9F%87%B7%F0%9F%87%BARU-194.156.99.39-5141
 vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.32:5269?security=reality&encryption=none&pbk=meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA&headerType=none&fp=qq&type=tcp&sni=max.ru&sid=4b198dc3bfffb7af#REALITY|RU🇷🇺
+vless://126e2c5f-20ab-4d85-8255-0dc90a39a08d@82.147.74.6:443?sni=cdn-3.musicboss.eu&alpn=h2&fp=chrome&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%E4%BF%84%E7%BD%97%E6%96%AF%20%7C%20RUS%20%231
 vless://20ed6c14-1ddf-4a75-beeb-b12fa0b3ded5@153.80.241.249:443?security=reality&encryption=none&pbk=R6dPLGB9VuzuqJWPfV8ktyDTOwHS2b2IDFlZvoNm4yY&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fi.kps-l1.com&sid=abcd1234#REALITY|RU🇷🇺
 vless://250865f0-4a0f-4e2e-8d14-4c39a25d0bef@g2de.velnix-services.ir:1080?security=reality&encryption=none&pbk=qmCIBP5Y6Pu7oxY--0sOXglNvHV9byxo2cyVsfAqUiI&headerType=none&fp=chrome&type=tcp&sni=www6.gameservice-iramn3.com&sid=307eb35dbf3a5385#REALITY|RU🇷🇺
 vless://27f26dee-9cf1-4cca-93f8-9ac23d311408@147.45.47.101:8443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=apple.com&sid=6ba85179e30d4fc2#REALITY|RU🇷🇺
