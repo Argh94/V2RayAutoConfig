@@ -21,6 +21,7 @@ ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.16:52014?security=reality&fl
 ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#REALITY|LT🇱🇹
 ss://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru19.net:443?sni=app.streamru19.net&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%B1%F0%9F%87%B9%5Bwww.v2nodes.com%5D%20vless-LT-1...
 ss://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru19.net:443?sni=app.streamru19.net&flow=xtls-rprx-vision&fp=firefox&security=tls#🆔soskeynet%20🔒%20VL--N/A%20🇱🇹%20LT%20170ms
+ss://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru19.net:443?sni=app.streamru19.net&flow=xtls-rprx-vision&fp=firefox&security=tls#🇱🇹[openproxylist.com]vless-LT
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YTJyZml4b3BoZGpmZmE4S1ZBNEFh@45.87.175.157:8080#%F0%9F%87%B1%F0%9F%87%B9LT-45.87.175.157-0342%5Cn
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YTJyZml4b3BoZGpmZmE4S1ZBNEFh@45.87.175.178:8080#%F0%9F%87%B1%F0%9F%87%B9LT-45.87.175.178-0271%5Cn
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxUld3WGh3ZkFCNWdBRW96VTRHMlBn@45.87.175.164:8080#%F0%9F%87%B1%F0%9F%87%B9LT-45.87.175.164-0283
@@ -171,6 +172,7 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.16:52014?security=reality
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#REALITY|LT🇱🇹
 vless://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru19.net:443?sni=app.streamru19.net&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%B1%F0%9F%87%B9%5Bwww.v2nodes.com%5D%20vless-LT-1...
 vless://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru19.net:443?sni=app.streamru19.net&flow=xtls-rprx-vision&fp=firefox&security=tls#🆔soskeynet%20🔒%20VL--N/A%20🇱🇹%20LT%20170ms
+vless://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru19.net:443?sni=app.streamru19.net&flow=xtls-rprx-vision&fp=firefox&security=tls#🇱🇹[openproxylist.com]vless-LT
 vless://c545160d-48fb-2a68-c03c-e59973f828c1@v79qx52zqm.nextcloud.slowcozy.app:443?security=reality&encryption=none&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=v79qx52zqm.nextcloud.slowcozy.app&sid=595704f74eb6#REALITY|LT🇱🇹
 vless://fd47216b-4217-4ec1-85b9-98304634a391@5.199.170.105:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=amd.com&fp=chrome&security=reality&pbk=xFUmqmEPEKyv-5ReppEM1oTkc04HQcBUfySH-EwPBlE&sid=6ba85179e30d4fc2#%F0%9F%91%89%F0%9F%86%94%40v2ray_configs_pool%F0%9F%93%A1%F0%9F%87%B1%F0%9F%87%B9%C2%AE%EF%B8%8FLithuania%C2%A9%EF%B8%8F%C5%A0iauliai%F0%9F%85%BF%EF%B8%8Fping%3A54.47ms
 vless://ffb6d3c1-103d-4168-9b75-e1cb5b7212b9@36sw.smarteracloud.com:443?mode=stream-one&path=%2F&security=tls&encryption=none&insecure=0&host=Tp013HrJ3f.TrUsTfOrTeAm.CoM&type=xhttp&allowInsecure=0&sni=Tp013HrJ3f.TrUsTfOrTeAm.CoM#LT🇱🇹
