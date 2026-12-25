@@ -37,6 +37,7 @@ hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tl
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&path=%2f#@V2ray_Collector
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&sni=91.211.27.231#@V2ray_Collector
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231#@V2ray_Collector
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231&allow_insecure=1#@OutlineReleasedKey
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231&path=%2f#@OutlineReleasedKey
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231&path=%2f&allow_insecure=1#@OutlineReleasedKey
 hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&fp=firefox#@V2ray_Collector
@@ -46,8 +47,8 @@ hysteria2://1798449136%3A4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AeegxCTkvj8Go8eBj
 hysteria2://1798449136%3A4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AeegxCTkvj8Go8eBjADsyWdKtLR37V7rjCujzjESokc0@84.38.185.57:36117?security=tls&obfs=salamander&obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d&insecure=1&allowInsecure=1&sni=us3.lumacache.com#@meliproxyy
 hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@134.65.224.86:33000?sni=hy1.kipfel.dev#%40VPsave
 hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@134.65.224.86:33000?sni=hy1.kipfel.dev#@VPsave
+hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy1.kipfel.dev:33000#@V2ray_Collector
 hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy1.kipfel.dev:33000?insecure=1&sni=hy1.kipfel.dev&mport=33000-39000#%F0%9F%87%A7%F0%9F%87%B7%20%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90%3Adafei.de%20%E5%B7%B4%E8%A5%BF%2004
-hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy2.kipfel.dev:33000,33000-39000?insecure=1&sni=hy2.kipfel.dev#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN
 hysteria2://2c366360-0333-4738-9423-6d5b378e3594@108.181.9.242:443?insecure=1&sni=iosapps.itunes.apple.com#%F0%9F%9A%B997%40v2ray_configs_pools
 hysteria2://2c366360-0333-4738-9423-6d5b378e3594@108.181.9.242:50000-53000/?insecure=1&pinSHA256=cf7790610abd92e3c38d6bcf932d34ace22b8edfa9260d6a1270722359595502&sni=iosapps.itunes.apple.com#🚹97@v2ray_configs_pools
 hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com#%40OutlineReleasedKey%20%231
@@ -71,16 +72,12 @@ hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@89.37.192.54:443?sni=ro-87-58-2
 hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?insecure=0&sni=fiproxy1.lockdwn.com&obfs=salamander&obfs-password=uw9b2qq5rx#Telegram%3A%40v2rayng3
 hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#@confiig_hub
 hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#Telegram:@v2rayng3
-hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#🌐سرور
 hysteria2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.107:443?headerType=none&encryption=none&sni=de2-balance.rezproffx.ru#@V2ray_Collector
 hysteria2://6ddb6a68-d5f5-ca30-3943-cf0c9876d50c@c4f4c444-tmkao0-tnnrly-g43g.sg7.hyhuawei.com:443?insecure=1&sni=c4f4c444-tmkao0-tnnrly-g43g.sg7.hyhuawei.com#@V2ray_Collector
 hysteria2://71rv8razg7dylovi@128.140.7.223:30000?insecure=0&sni=dash.mahdighofran.xyz&obfs=salamander&obfs-password=ovhugc2itg9w5jyx#%40EXPRESSVPN_420
 hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&obfs=salamander&obfs-password=ovhugc2itg9w5jyx&insecure=0&sni=dash.mahdighofran.xyz#@EXPRESSVPN_420
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@13.229.94.83:443?insecure=1&sni=www.bing.com#%F0%9F%87%B8%F0%9F%87%AC%20%E6%96%B0%E5%8A%A0%E5%9D%A1%20%7C%20SGP%20%236
 hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@13.229.94.83:443?insecure=1&sni=www.bing.com#%F0%9F%87%B8%F0%9F%87%ACSG-%F0%9F%9A%80%40VPNine1
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@52.79.200.27:443?insecure=1&sni=www.bing.com#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%20%7C%20KOR%20%231
 hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@52.79.200.27:443?insecure=1&sni=www.bing.com#%F0%9F%87%B0%F0%9F%87%B7KR-%F0%9F%9A%80%40VPNine1
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@52.79.200.27:443?insecure=1&sni=www.bing.com#🌐سرور
 hysteria2://7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8@48.102.229.114:443/?sni=der.substituteme.space#@OutlineReleasedKey
 hysteria2://7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8@48.102.229.114:443?sni=der.substituteme.space#@V2ray_Collector
 hysteria2://7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8@der.substituteme.space:443?security=tls&insecure=0&sni=der.substituteme.space#@OutlineReleasedKey
