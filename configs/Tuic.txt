@@ -14,6 +14,7 @@ tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:3355
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=quick2.634570.xyz#@OutlineReleasedKey
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?security=tls&sni=quick2.634570.xyz&alpn=h3#@V2ray_Collector
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?security=tls&sni=quick2.634570.xyz&insecure=0&alpn=h3#@V2ray_Collector
+tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?sni=quick2.634570.xyz&alpn=h3&congestion_control=bbr#@OutlineReleasedKey
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?sni=quick2.634570.xyz&congestion_control=cubic&alpn=h3#@OutlineReleasedKey
 tuic://8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9:8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9@07579ade-tpneo0-u5ip77-duku.sj.gotochinatown.net:443?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=07579ade-tpneo0-u5ip77-duku.sj.gotochinatown.net#@V2ray_Collector
 tuic://c11ff50c-f582-11ee-94df-f23c9164ca5d:c11ff50c-f582-11ee-94df-f23c9164ca5d@04877f03-tpneo0-u3xqxa-1q91p.sj.gotochinatown.net:443?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=04877f03-tpneo0-u3xqxa-1q91p.sj.gotochinatown.net#@OutlineReleasedKey
