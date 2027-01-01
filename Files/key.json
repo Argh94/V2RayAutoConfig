@@ -217,7 +217,7 @@
   "Vmess": ["vmess:\\/\\/[^ \\n\\r<\"']+"],
   "Vless": ["vless:\\/\\/[^ \\n\\r<\"']+"],
   "Trojan": ["trojan:\\/\\/[^ \\n\\r<\"']+"],
-  "ShadowSocks": ["ss:\\/\\/[^ \\n\\r<\"']+", "shadowsocks:\\/\\/[^ \\n\\r<\"']+"],
+  "ShadowSocks": ["(?<!\\S)ss:\\/\\/[^ \\n\\r<\"']+", "shadowsocks:\\/\\/[^ \\n\\r<\"']+"],
   "ShadowSocksR": ["ssr:\\/\\/[^ \\n\\r<\"']+"],
   "Tuic": ["tuic:\\/\\/[^ \\n\\r<\"']+", "tuic5:\\/\\/[^ \\n\\r<\"']+"],
   "Hysteria2": ["hy2:\\/\\/[^ \\n\\r<\"']+", "hysteria2:\\/\\/[^ \\n\\r<\"']+"],
